@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-J’aime fabriquer les outils qui me manquent au quotidien. Parfois, c’est un bouton de volume à portée de main. Parfois, c’est l’heure du prochain tram sur mon écran verrouillé.
+Je suis **ingénieur logiciel senior avec 20 ans d’expérience**. J’aime fabriquer les outils qui me manquent au quotidien. Parfois, c’est un bouton de volume à portée de main. Parfois, c’est l’heure du prochain tram sur mon écran verrouillé.
 
 ### Trois projets à découvrir
 
@@ -18,7 +18,7 @@ J’aime fabriquer les outils qui me manquent au quotidien. Parfois, c’est un 
 <details>
 <summary>English · Code, sound &amp; circuits</summary>
 
-I build the tools I wish I had. Sometimes that’s a volume knob within easy reach. Sometimes it’s the next tram departure on my lock screen.
+I’m a **senior software engineer with 20 years of experience**. I build the tools I wish I had. Sometimes that’s a volume knob within easy reach. Sometimes it’s the next tram departure on my lock screen.
 
 - **[MOTU 828 Remote](https://edikabe.github.io/motu-828-physical-remote/)** — A hardware remote for my audio interface, from a 3D model to an ESP32 prototype.
 - **[Pi Roam plugins](https://edikabe.github.io/pi-roam-plugins/)** — I run Vite servers, manage local models in LM Studio and check on my 3D printer without leaving Pi Roam.
